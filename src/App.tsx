@@ -114,9 +114,11 @@ export default function App() {
         <div className="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] bg-rose-500/10 blur-[140px] rounded-full animate-pulse" style={{ animationDelay: '2s' }} />
       </div>
 
-      <div className="w-full sm:w-[90vw] max-w-lg sm:max-w-2xl h-dvh sm:h-[90vh] sm:max-h-[960px] flex flex-col justify-center relative z-10 sm:glass sm:rounded-[48px] sm:shadow-[0_0_100px_rgba(0,0,0,0.6)] sm:border-white/10 overflow-hidden transition-all duration-500">
+      <div className="w-full sm:w-[90vw] max-w-lg sm:max-w-2xl h-dvh sm:h-[min(90vh,960px)] flex flex-col relative z-10 sm:glass sm:rounded-[48px] sm:shadow-[0_0_100px_rgba(0,0,0,0.6)] sm:border-white/10 overflow-hidden transition-all duration-500">
         <AnimatePresence mode="wait">
-          {renderScreen()}
+          <div className="flex-1 flex flex-col overflow-y-auto overflow-x-hidden no-scrollbar">
+            {renderScreen()}
+          </div>
         </AnimatePresence>
       </div>
     </div>

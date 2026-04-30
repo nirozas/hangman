@@ -23,10 +23,11 @@ export default function HangmanSVG({ wrongCount, maxWrong, won, lost, difficulty
   const partsToShow = Math.min(Math.ceil((wrongCount / maxWrong) * totalDetailedParts), totalDetailedParts);
 
   return (
-    <div className="relative w-full max-w-[340px] sm:max-w-[420px] aspect-[4/5] mx-auto perspective-[1200px]">
+    <div className="relative w-full h-full max-w-[340px] sm:max-w-[420px] mx-auto perspective-[1200px] flex items-center justify-center">
       <motion.svg
         viewBox="0 0 220 320"
-        className="w-full h-full drop-shadow-[0_25px_50px_rgba(0,0,0,0.6)]"
+        preserveAspectRatio="xMidYMid meet"
+        className="w-full h-full max-h-full drop-shadow-[0_25px_50px_rgba(0,0,0,0.6)]"
       >
         <defs>
           <radialGradient id="skinGrad" cx="30%" cy="30%" r="70%">

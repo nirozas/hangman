@@ -16,7 +16,7 @@ export default function WordRevealCard({ round, groupColor, onContinue }: Props)
 
   return (
     <motion.div
-      className="min-h-dvh px-4 py-6 max-w-lg mx-auto flex flex-col items-center justify-center"
+      className="flex-1 px-4 py-6 max-w-lg mx-auto flex flex-col items-center justify-center"
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
     >
       <motion.div

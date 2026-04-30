@@ -11,7 +11,7 @@ interface Props {
 export default function HomeScreen({ onPlay, onSetup, groupCount, soundEnabled, onToggleSound }: Props) {
   return (
     <motion.div
-      className="flex flex-col items-center justify-center min-h-dvh px-4 py-8 gap-8 relative overflow-hidden"
+      className="flex-1 flex flex-col items-center justify-center px-4 py-8 gap-8 relative overflow-hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
